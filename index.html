@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content="Sadaf Affiliate Hub - Personal brand portfolio for affiliate marketing expert. Specializing in Amazon Affiliate, Pinterest & Instagram Marketing. Modern product promotions.">
+  <meta name="keywords" content="Affiliate Marketing, Amazon Affiliate, Pinterest Marketing, Instagram Promotion, Sadaf Affiliate Hub, Digital Marketing">
+  <meta name="author" content="Sadaf Affiliate Hub">
+  <meta name="pinterest-rich-pin" content="true">
+  <title>Sadaf Affiliates | Aesthetic Affiliate Portfolio</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #FFFBF5;  /* warm cream base */
+      color: #2C2A2A;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    /* AESTHETIC COLOR PALETTE - Soft Earthy & Muted Rose */
+    :root {
+      --sage: #9CAF88;
+      --dusty-rose: #D4A5A5;
+      --terracotta: #E2C2B3;
+      --warm-beige: #F9F1E7;
+      --deep-forest: #6B705C;
+      --soft-lavender: #E6DFD9;
+      --muted-gold: #C4A484;
+      --cream-white: #FFF9F0;
+      --shadow-soft: 0 15px 35px -12px rgba(100, 70, 60, 0.12);
+      --shadow-hover: 0 28px 38px -16px rgba(100, 70, 60, 0.2);
+      --gradient-hero: linear-gradient(125deg, #FEF7E8 0%, #F7EDE2 100%);
+      --grad-card: linear-gradient(135deg, #FFFFFF, #FEFAF5);
+    }
+
+    /* Sticky Navbar - Aesthetic glassmorphism */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 251, 240, 0.92);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.02);
+      border-bottom: 1px solid rgba(157, 129, 103, 0.2);
+    }
+
+    .nav-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.7rem;
+      font-weight: 800;
+      background: linear-gradient(120deg, #B5838A, #9CAF88);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: -0.4px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #6B5A4E;
+      transition: 0.25s;
+      font-size: 1rem;
+    }
+
+    .nav-links a:hover {
+      color: #B5838A;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 1.7rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #9B7B6C;
+    }
+
+    @media (max-width: 780px) {
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        padding: 1.2rem 0;
+      }
+      .nav-links.show {
+        display: flex;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      .nav-container {
+        padding: 1rem 1.5rem;
+      }
+    }
+
+    /* Container & sections */
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 4rem 1.8rem;
+    }
+
+    section {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Buttons - Aesthetic earth tones */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0.8rem 2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: linear-gradient(105deg, #C4A484, #B5838A);
+      color: white;
+      box-shadow: 0 6px 14px rgba(181, 131, 138, 0.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(181, 131, 138, 0.35);
+      background: linear-gradient(105deg, #B5838A, #9CAF88);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid #C4A484;
+      color: #9B7A6B;
+    }
+
+    .btn-outline:hover {
+      background: #FCF4E7;
+      transform: translateY(-2px);
+      border-color: #B5838A;
+      color: #B5838A;
+    }
+
+    /* Hero - Aesthetic warm */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      background: var(--gradient-hero);
+      border-radius: 2.5rem;
+      padding: 3rem 2rem;
+      border: 1px solid rgba(196, 164, 132, 0.2);
+    }
+
+    .hero-content {
+      flex: 1.2;
+    }
+
+    .hero-badge {
+      background: rgba(156, 175, 136, 0.15);
+      display: inline-block;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #8B6B5D;
+    }
+
+    .hero-content h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      margin: 1rem 0 0.8rem;
+      background: linear-gradient(125deg, #B5838A, #9CAF88);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-tagline {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #A07C6B;
+    }
+
+    .hero-desc {
+      margin: 1rem 0 1.8rem;
+      color: #5A4A3E;
+    }
+
+    .hero-image {
+      flex: 0.8;
+      text-align: center;
+    }
+
+    .hero-image img {
+      max-width: 100%;
+      border-radius: 2rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    /* Section titles - aesthetic gradient */
+    .section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 2.5rem;
+      background: linear-gradient(115deg, #B5838A, #9CAF88);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* About Grid */
+    .about-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      background: var(--cream-white);
+      border-radius: 2rem;
+      padding: 2rem;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid #F2E5D8;
+    }
+
+    .about-text {
+      flex: 1.5;
+    }
+
+    .about-stats {
+      flex: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .stat-card {
+      background: #FEF7ED;
+      padding: 1rem;
+      border-radius: 1.5rem;
+      text-align: center;
+      flex: 1;
+      border: 1px solid #F0E2D4;
+      transition: 0.2s;
+    }
+    .stat-card:hover {
+      background: #FFFBF5;
+      transform: translateY(-3px);
+    }
+
+    /* Services Cards - aesthetic */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 2rem;
+    }
+
+    .service-card {
+      background: var(--grad-card);
+      padding: 2rem 1.2rem;
+      border-radius: 2rem;
+      text-align: center;
+      transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(196, 164, 132, 0.2);
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-hover);
+      border-color: rgba(181, 131, 138, 0.35);
+    }
+
+    .service-icon {
+      font-size: 2.8rem;
+      background: linear-gradient(145deg, #B5838A, #9CAF88);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 1rem;
+    }
+
+    /* Social Section */
+    .social-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .social-btn {
+      background: white;
+      padding: 0.9rem 2rem;
+      border-radius: 60px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      color: #5F4D3E;
+      transition: 0.25s;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid #EDE0D4;
+    }
+
+    .social-btn i {
+      font-size: 1.4rem;
+    }
+
+    .social-btn.pinterest:hover { background: #BD7A6A; color: white; border-color: #BD7A6A; }
+    .social-btn.instagram:hover { background: #D4A5A5; color: white; border-color: #D4A5A5; }
+    .social-btn.email:hover { background: #9CAF88; color: white; border-color: #9CAF88; }
+    .social-btn.whatsapp:hover { background: #A2B38B; color: white; border-color: #A2B38B; }
+
+    /* Portfolio Grid */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .portfolio-item {
+      background: white;
+      border-radius: 1.5rem;
+      overflow: hidden;
+      transition: all 0.35s ease;
+      box-shadow: var(--shadow-soft);
+      cursor: pointer;
+      border: 1px solid #F2E4D8;
+    }
+
+    .portfolio-item:hover {
+      transform: scale(1.02) translateY(-5px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .portfolio-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      background: #F0E5DA;
+    }
+
+    .portfolio-info {
+      padding: 1.2rem;
+      background: #FFFDF9;
+    }
+
+    /* Why Choose Me */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .why-card {
+      background: #FEF9F2;
+      padding: 1.5rem;
+      border-radius: 1.5rem;
+      text-align: center;
+      transition: 0.25s;
+      border: 1px solid #F2E4D8;
+    }
+    .why-card:hover {
+      background: white;
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    /* Contact */
+    .contact-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      background: var(--cream-white);
+      border-radius: 2rem;
+      padding: 2rem;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid #F0E2D4;
+    }
+
+    .contact-form {
+      flex: 1.2;
+    }
+
+    .contact-info {
+      flex: 0.8;
+    }
+
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 0.9rem;
+      margin: 0.7rem 0;
+      border-radius: 1rem;
+      border: 1px solid #EADCCE;
+      background: #FFFDF8;
+      font-family: 'Inter', sans-serif;
+    }
+    .contact-form input:focus, .contact-form textarea:focus {
+      outline: none;
+      border-color: #C4A484;
+      box-shadow: 0 0 0 2px rgba(196, 164, 132, 0.2);
+    }
+
+    /* Footer - warm deep */
+    footer {
+      background: #2F2A24;
+      color: #EADCCE;
+      padding: 2rem 2rem 1rem;
+      margin-top: 3rem;
+    }
+
+    .footer-inner {
+      max-width: 1280px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .footer-links a {
+      color: #DBC9B8;
+      text-decoration: none;
+      margin-right: 1rem;
+      transition: 0.2s;
+    }
+    .footer-links a:hover { color: #E2C2B3; }
+
+    .copyright {
+      text-align: center;
+      padding-top: 2rem;
+      font-size: 0.8rem;
+      border-top: 1px solid #4D3F34;
+      margin-top: 1.5rem;
+    }
+
+    /* Animations */
+    @keyframes floatUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .animate-float {
+      animation: floatUp 0.7s ease forwards;
+    }
+
+    /* extra aesthetic touch */
+    .highlight {
+      color: #B5838A;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">Sadaf Affiliate Hub</div>
+    <button class="menu-toggle" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+    <ul class="nav-links" id="navLinksList">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <!-- Hero Section -->
+  <div class="container" id="home">
+    <div class="hero animate-float">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fas fa-leaf"></i> Mindful Affiliate Partner</span>
+        <h1>Sadaf Affiliate Hub</h1>
+        <div class="hero-tagline">Smart Affiliate Marketing & Modern Product Recommendations</div>
+        <p class="hero-desc">Blending authenticity with aesthetics — helping brands bloom through Amazon affiliate, Pinterest vibes, and Instagram storytelling. Let's grow together with purpose.</p>
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="#portfolio" class="btn btn-primary">View Portfolio <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="e2f2130f-1155-4247-8d92-1b46953413be.png" alt="Affiliate Marketing Expert">
+      </div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <div class="container" id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p style="font-size: 1.1rem; margin-bottom: 1rem;">🌿 <strong class="highlight">Affiliate Marketing Curator & Digital Storyteller</strong></p>
+        <p>I'm Sadaf, an <strong class="highlight">Amazon Affiliate Specialist</strong> with a passion for curating modern products that blend style and function. Through <strong class="highlight">Pinterest & Instagram</strong>, I create authentic narratives that drive high-quality traffic. My expertise includes ethical affiliate promotions, honest reviews, and helping brands find their voice in the digital space. Let's collaborate to turn clicks into meaningful connections.</p>
+        <div style="margin-top: 1.2rem;"><i class="fas fa-check-circle" style="color:#B5838A;"></i> Amazon Influencer & Affiliate   <i class="fas fa-chart-line" style="color:#9CAF88; margin-left: 1rem;"></i> Pinterest Growth Curator</div>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card"><i class="fas fa-chart-simple"></i> <h3>250+</h3><p>Campaigns</p></div>
+        <div class="stat-card"><i class="fab fa-pinterest"></i> <h3>1.2M+</h3><p>Monthly Views</p></div>
+        <div class="stat-card"><i class="fas fa-tag"></i> <h3>98%</h3><p>Client Trust</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services Section -->
+  <div class="container" id="services">
+    <h2 class="section-title">What I Offer</h2>
+    <div class="services-grid">
+      <div class="service-card"><div class="service-icon"><i class="fas fa-dollar-sign"></i></div><h3>Affiliate Marketing</h3><p>Full-funnel Amazon affiliate & niche campaigns.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fab fa-pinterest"></i></div><h3>Pinterest Marketing</h3><p>Viral pin strategies, rich pins & aesthetic content.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fab fa-instagram"></i></div><h3>Instagram Promotion</h3><p>Reels, stories, affiliate content & engagement.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-bullhorn"></i></div><h3>Product Promotion</h3><p>Modern trending products, honest reviews, UGC.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-chart-line"></i></div><h3>Digital Marketing</h3><p>SEO, content marketing & conversion optimization.</p></div>
+    </div>
+  </div>
+
+  <!-- Social Media Section -->
+  <div class="container">
+    <h2 class="section-title">Let's Connect Socially</h2>
+    <div class="social-buttons">
+      <a href="#" class="social-btn pinterest"><i class="fab fa-pinterest"></i> Pinterest</a>
+      <a href="#" class="social-btn instagram"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="mailto:hello@sadafaffiliatehub.com" class="social-btn email"><i class="fas fa-envelope"></i> Email</a>
+      <a href="#" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="container" id="contact">
+    <h2 class="section-title">Get In Touch</h2>
+    <div class="contact-wrapper">
+      <div class="contact-form">
+        <input type="text" placeholder="Your Name" id="contactName">
+        <input type="email" placeholder="Email Address" id="contactEmail">
+        <textarea rows="4" placeholder="Tell me about your brand/collaboration..." id="contactMsg"></textarea>
+        <button class="btn btn-primary" id="submitContact">Send Message <i class="fas fa-paper-plane"></i></button>
+      </div>
+      <div class="contact-info">
+        <h3><i class="fas fa-map-marker-alt"></i> Let's Talk</h3>
+        <p><i class="fas fa-envelope"></i> sadafaffiliates@gmail.com</p>
+        <p><i class="fab fa-pinterest"></i> https://www.pinterest.com/sadafaffiliates117/</p>
+        <p><i class="fab fa-instagram"></i> @sadafaffiliates178</p>
+        <div style="margin-top: 1rem;"><i class="fas fa-clock"></i> Response within 24h</div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div><h3 style="color:#F2E0D0;">Sadaf Affiliate Hub</h3><p>Smart Affiliate Marketing & Modern Product Recommendations</p></div>
+    <div class="footer-links"><a href="#home">Home</a> <a href="#about">About</a> <a href="#services">Services</a> </div>
+    <div><i class="fab fa-pinterest"></i> <i class="fab fa-instagram"></i> <i class="fas fa-envelope"></i></div>
+  </div>
+  <div class="copyright">© 2025 Sadaf Affiliate Hub — All Rights Reserved. Ethically crafted affiliate experiences.</div>
+</footer>
+
+<script>
+  // Mobile Menu Toggle
+  const mobileBtn = document.getElementById('mobileMenuBtn');
+  const navList = document.getElementById('navLinksList');
+  if(mobileBtn) {
+    mobileBtn.addEventListener('click', () => {
+      navList.classList.toggle('show');
+    });
+  }
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', (e) => {
+      if(navList.classList.contains('show')) navList.classList.remove('show');
+      const targetId = link.getAttribute('href').substring(1);
+      const targetEl = document.getElementById(targetId);
+      if(targetEl) {
+        e.preventDefault();
+        targetEl.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+  // Portfolio Data (aesthetic-friendly)
+  const portfolioItems = [
+    { img: "https://placehold.co/400x300/FCF3EA/C4A484?text=Aesthetic+Pinterest+Pin", title: "Viral Pinterest Strategy", category: "Pinterest Marketing" },
+    { img: "https://placehold.co/400x300/FAF0E6/D4A5A5?text=Instagram+Reel+Ad", title: "Instagram Product Reel", category: "Instagram Promotion" },
+    { img: "https://placehold.co/400x300/F6EDE3/9CAF88?text=Amazon+Affiliate", title: "Amazon Best Sellers Campaign", category: "Affiliate Work" },
+    { img: "https://placehold.co/400x300/F5EADF/C4A484?text=Modern+Gadget+Promo", title: "Smart Gadgets Showcase", category: "Product Promotion" },
+    { img: "https://placehold.co/400x300/F9EFE6/B5838A?text=Home+Essentials+Pin", title: "Home Decor Affiliate", category: "Pinterest Pins" },
+    { img: "https://placehold.co/400x300/F6EADE/A2B38B?text=Beauty+Collab", title: "Skincare Routine Campaign", category: "Instagram Posts" }
+  ];
+
+  const portfolioGrid = document.getElementById('portfolioGrid');
+  function renderPortfolio() {
+    if(portfolioGrid) {
+      portfolioGrid.innerHTML = portfolioItems.map(item => `
+        <div class="portfolio-item">
+          <img class="portfolio-img" src="${item.img}" alt="${item.title}">
+          <div class="portfolio-info">
+            <h4>${item.title}</h4>
+            <p style="color:#B5838A;"><i class="fas fa-tag"></i> ${item.category}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+  }
+  renderPortfolio();
+
+  // Contact Form Alert
+  const contactBtn = document.getElementById('submitContact');
+  if(contactBtn) {
+    contactBtn.addEventListener('click', () => {
+      const name = document.getElementById('contactName')?.value;
+      const email = document.getElementById('contactEmail')?.value;
+      if(name && email) alert(`✨ Thanks ${name}! I'll reach out shortly to discuss affiliate opportunities.`);
+      else alert("Please fill your name and email to connect.");
+    });
+  }
+
+  // Intersection Observer for fade-in
+  const fadeItems = document.querySelectorAll('.hero, .about-grid, .services-grid, .portfolio-item, .why-card, .contact-wrapper');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+  fadeItems.forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    observer.observe(el);
+  });
+  document.querySelector('.hero') && (document.querySelector('.hero').style.opacity = '1', document.querySelector('.hero').style.transform = 'translateY(0)');
+</script>
+</body>
+</html>
